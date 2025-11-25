@@ -1,0 +1,69 @@
+{
+  "prerequisites": [
+    "Basic computer literacy & file management.",
+    "Familiarity with any programming language is helpful.",
+    "A curious mindset and a desire to build things!"
+  ],
+  "categories": [
+    {
+      "name": "1. Fundamentals",
+      "icon": "fundamentals",
+      "tooltip": "The essential starting point for any C# developer, covering the basic building blocks.",
+      "topics": [
+        { "name": "Basics of C# syntax", "xp": 100, "exercises": 10, "tooltip": "Learn variables, data types, control flow, and methods.", "masteryBenefit": "write and understand basic C# programs and scripts." },
+        { "name": "Understanding .NET runtime", "xp": 150, "exercises": 5, "tooltip": "Discover how your C# code is compiled and executed by the CLR.", "masteryBenefit": "diagnose performance issues and understand memory management." },
+        { "name": "Package management with NuGet", "xp": 100, "exercises": 5, "tooltip": "Learn how to use NuGet to add external libraries to your projects.", "masteryBenefit": "leverage the vast ecosystem of .NET libraries to build faster." }
+      ]
+    },
+    {
+      "name": "2. Core Programming",
+      "icon": "core",
+      "tooltip": "Dive deeper into programming concepts that apply across languages, mastered in C#.",
+      "topics": [
+        { "name": "OOP mastery", "xp": 300, "exercises": 20, "tooltip": "Master classes, objects, inheritance, polymorphism, and encapsulation.", "masteryBenefit": "design and build complex, maintainable, and scalable applications." },
+        { "name": "Error handling and debugging", "xp": 200, "exercises": 15, "tooltip": "Learn to anticipate, catch, and handle errors gracefully using try-catch blocks.", "masteryBenefit": "write robust applications and efficiently find and fix bugs." },
+        { "name": "File, memory, threading basics", "xp": 250, "exercises": 15, "tooltip": "Understand how to work with the file system, manage memory, and run tasks in parallel.", "masteryBenefit": "create high-performance applications that can process data concurrently." }
+      ]
+    },
+    {
+      "name": "3. Web Development",
+      "icon": "web",
+      "tooltip": "Build modern, fast, and scalable web applications and APIs with ASP.NET Core.",
+      "topics": [
+        { "name": "ASP.NET Core basics", "xp": 250, "exercises": 20, "tooltip": "Set up your first web project and understand the request pipeline.", "masteryBenefit": "create functional web servers and simple API endpoints." },
+        { "name": "MVC and Razor Pages", "xp": 300, "exercises": 25, "tooltip": "Learn two powerful patterns for building dynamic, server-rendered web UIs.", "masteryBenefit": "build everything from simple websites to complex web applications." },
+        { "name": "Dependency Injection usage", "xp": 200, "exercises": 10, "tooltip": "Understand how to use DI to write loosely-coupled and testable code.", "masteryBenefit": "write professional-grade, maintainable application code." }
+      ]
+    },
+    {
+      "name": "4. Data and Integration",
+      "icon": "data",
+      "tooltip": "Connect your application to databases and other services to store and retrieve information.",
+      "topics": [
+        { "name": "EF Core and SQL", "xp": 350, "exercises": 30, "tooltip": "Use Entity Framework Core to interact with SQL databases using C# objects.", "masteryBenefit": "efficiently manage application data in a relational database." },
+        { "name": "API creation and consumption", "xp": 300, "exercises": 25, "tooltip": "Learn to build your own APIs and communicate with other third-party APIs.", "masteryBenefit": "create applications that can integrate with any service on the web." },
+        { "name": "Auth and identity basics", "xp": 250, "exercises": 20, "tooltip": "Secure your applications by implementing user authentication and authorization.", "masteryBenefit": "protect user data and control access to features in your application." }
+      ]
+    },
+    {
+      "name": "5. Architecture and Security",
+      "icon": "architecture",
+      "tooltip": "Learn to design robust, secure, and scalable systems like a software architect.",
+      "topics": [
+        { "name": "SOLID and clean architecture", "xp": 400, "exercises": 15, "tooltip": "Apply time-tested principles to create maintainable and flexible software designs.", "masteryBenefit": "design software that is easy to change and evolve over time." },
+        { "name": "Secure coding and hardening", "xp": 350, "exercises": 20, "tooltip": "Learn to identify and prevent common security vulnerabilities like SQL injection and XSS.", "masteryBenefit": "build secure applications that protect against malicious attacks." },
+        { "name": "Scaling patterns", "xp": 300, "exercises": 10, "tooltip": "Discover techniques like caching, load balancing, and messaging queues to handle growth.", "masteryBenefit": "architect systems that can gracefully handle millions of users." }
+      ]
+    },
+    {
+      "name": "6. Enterprise Mastery",
+      "icon": "enterprise",
+      "tooltip": "Master the tools and techniques used to build and deploy large-scale, enterprise-grade applications.",
+      "topics": [
+        { "name": "Microservices and containers", "xp": 500, "exercises": 30, "tooltip": "Learn to break down large applications into smaller services and package them with Docker.", "masteryBenefit": "build and deploy highly scalable and resilient distributed systems." },
+        { "name": "CI/CD pipelines", "xp": 350, "exercises": 15, "tooltip": "Automate the build, test, and deployment process for your applications.", "masteryBenefit": "ship new features to users faster and with greater confidence." },
+        { "name": "Cloud deployment and monitoring", "xp": 400, "exercises": 20, "tooltip": "Deploy your applications to the cloud and monitor their health and performance.", "masteryBenefit": "operate and maintain production applications on platforms like Azure or AWS." }
+      ]
+    }
+  ]
+}

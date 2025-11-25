@@ -1,0 +1,5 @@
+{
+  "name": "C# Mastery Planner",
+  "description": "An educational app that creates a detailed learning plan to master C# and .NET, using AI to calculate experience points and required exercises.",
+  "requestFramePermissions": []
+}

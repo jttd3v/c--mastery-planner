@@ -1,0 +1,85 @@
+<style>
+  @keyframes sway {
+    0%, 100% {
+      transform: translateX(-3%) rotate(-1deg);
+    }
+    50% {
+      transform: translateX(3%) rotate(1deg);
+    }
+  }
+  .sway-animation {
+    animation: sway 6s ease-in-out infinite;
+    transform-origin: bottom center;
+  }
+
+  @keyframes blink {
+    0%, 90%, 100% {
+      transform: scaleY(1);
+    }
+    95% {
+      transform: scaleY(0.05);
+    }
+  }
+  .eye {
+      transform-origin: center;
+      animation: blink 4s infinite;
+  }
+  .eye-right {
+    animation-delay: 0.1s;
+  }
+
+  .speech-bubble {
+    transition: opacity 0.4s ease-in-out, transform 0.4s ease-in-out;
+    opacity: 0;
+    transform: translateY(10px) scale(0.95);
+    pointer-events: none;
+  }
+  .bubble-visible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+  }
+</style>
+<div class="flex flex-col items-center justify-center h-full text-center">
+  <!-- Mascot SVG -->
+  <div class="relative w-40 h-32">
+    <!-- Speech bubble -->
+    <div 
+      class="speech-bubble absolute z-10 -top-14 left-1/2 -translate-x-1/2 w-max max-w-xs bg-indigo-600 text-white text-sm font-medium px-4 py-3 rounded-2xl shadow-lg"
+      [class.bubble-visible]="bubbleVisible()">
+      <p class="text-center">{{ currentMessage() }}</p>
+      <div class="absolute left-1/2 -translate-x-1/2 bottom-[-8px] w-0 h-0 border-l-8 border-l-transparent border-r-8 border-r-transparent border-t-8 border-t-indigo-600"></div>
+    </div>
+    
+    <!-- Character SVG -->
+    <svg viewBox="0 0 100 80" class="w-full h-full drop-shadow-lg">
+      <!-- Shadow -->
+      <ellipse cx="50" cy="75" rx="30" ry="5" class="fill-black/20" />
+      
+      <g class="sway-animation">
+        <!-- Body -->
+        <path d="M 85,60 C 95,40 90,20 75,15 C 60,10 55,20 50,25 C 45,20 40,10 25,15 C 10,20 5,40 15,60 C 25,80 75,80 85,60 Z" class="fill-white" />
+        
+        <!-- Eyes -->
+        <circle cx="40" cy="45" r="4" class="fill-slate-800 eye" />
+        <circle cx="60" cy="45" r="4" class="fill-slate-800 eye eye-right" />
+        
+        <!-- Blush -->
+        <ellipse cx="30" cy="55" rx="5" ry="3" class="fill-pink-300/80" />
+        <ellipse cx="70" cy="55" rx="5" ry="3" class="fill-pink-300/80" />
+        
+        <!-- Mouth -->
+        <path d="M 48,58 C 50,62 52,62 54,58" class="stroke-slate-700" stroke-width="1.5" fill="none" stroke-linecap="round" />
+      </g>
+    </svg>
+  </div>
+
+  <!-- Level and Title -->
+  <div class="mt-4">
+    <p class="text-sm text-slate-400">Your Companion</p>
+    <h4 class="text-xl font-bold text-white">{{ levelTitle() }}</h4>
+    <p class="text-indigo-400 font-mono bg-indigo-500/10 px-3 py-1 rounded-full text-sm mt-2">
+      Level {{ level() }}
+    </p>
+  </div>
+</div>
